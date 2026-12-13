@@ -16,7 +16,7 @@ Oba formuláre POSTujú na existujúci verejný endpoint backendu:
 |---|---|---|
 | `NEXT_PUBLIC_API_BASE` | backend appky (kam ide formulár) | `https://api.admtechnics.sk` |
 | `NEXT_PUBLIC_APP_URL` | platená appka (odkazy „Prihlásiť sa") | `https://jobik.admtechnics.sk` |
-| `NEXT_PUBLIC_BASE_PATH` | podcesta na Pages | *(prázdne — beží na vlastnej doméne `demo.admtechnics.sk`)* |
+| `NEXT_PUBLIC_BASE_PATH` | podcesta na Pages | *(prázdne — beží na vlastnej doméne `registracia.admtechnics.sk`)* |
 
 ## Lokálne
 ```bash
@@ -27,10 +27,10 @@ npm run build      # statický export do out/
 
 ## Deploy
 Automaticky cez GitHub Actions (`.github/workflows/pages.yml`) pri každom push na `master`.
-Výstup `out/` sa nasadí na GitHub Pages → **`https://demo.admtechnics.sk`**
+Výstup `out/` sa nasadí na GitHub Pages → **`https://registracia.admtechnics.sk`**
 (vlastná doména cez `public/CNAME`).
 
 ### Manuálne kroky (jednorazovo)
-1. **DNS (Websupport, admtechnics.sk):** CNAME `demo` → `marten55.github.io`.
-2. **Backend (Render):** do `FRONTEND_ORIGINS` (CORS) pridať `https://demo.admtechnics.sk`,
+1. **DNS (Websupport, admtechnics.sk):** CNAME `registracia` → `marten55.github.io`.
+2. **Backend (Render):** do `FRONTEND_ORIGINS` (CORS) pridať `https://registracia.admtechnics.sk`,
    inak formulár hlási „Failed to fetch".
