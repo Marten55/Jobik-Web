@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
   output: "export",
   // next/image nemá na statickom exporte optimalizačný server → servuj obrázky ako sú.
   images: { unoptimized: true },
-  // GitHub Pages servuje /demo ako /demo/index.html — trailing slash zaručí správne cesty.
+  // GitHub Pages servuje /vop ako /vop/index.html — trailing slash zaručí správne cesty.
   trailingSlash: true,
   ...(basePath ? { basePath, assetPrefix: basePath } : {}),
 };

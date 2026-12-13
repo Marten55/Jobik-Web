@@ -7,7 +7,7 @@ import { APP_URL } from "@/lib/site";
 export const metadata = {
   title: "Jobík — nemecké zákazky pre tvoju remeselnú firmu",
   description:
-    "Nájdeme ti nemecké firmy = tvojich klientov a oslovíme ich za teba personalizovaným e-mailom z tvojej vlastnej adresy. Vyber balík a rezervuj si miesto, alebo vyskúšaj demo zadarmo.",
+    "Nájdeme ti nemecké firmy = tvojich klientov a oslovíme ich za teba personalizovaným e-mailom z tvojej vlastnej adresy. Vyber balík a rezervuj si miesto.",
 };
 
 const STEPS = [
@@ -63,8 +63,7 @@ export default function HomePage() {
           odpovedia. Vyber si balík nižšie a rezervuj si miesto — ozveme sa a spustíme onboarding.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
-          <Link href="/demo" className="btn">Vyskúšaj demo zadarmo</Link>
-          <a href="#rezervacia" className="btn-ghost text-sm">Rezervovať miesto</a>
+          <a href="#rezervacia" className="btn">Rezervovať miesto</a>
         </div>
       </section>
 
@@ -117,12 +116,7 @@ export default function HomePage() {
           })}
         </div>
         <p className="mt-3 text-xs text-muted">
-          K cene sa účtuje 23 % DPH. Platba prebieha bankovým prevodom na faktúru. Chceš si to
-          najprv nezáväzne pozrieť?{" "}
-          <Link href="/demo" className="text-accent hover:underline">
-            Vyskúšaj demo zadarmo
-          </Link>
-          .
+          K cene sa účtuje 23 % DPH. Platba prebieha bankovým prevodom na faktúru.
         </p>
       </section>
 

@@ -24,7 +24,7 @@ jobs:
       # Backend appky (kam ide formulár) + adresa platenej appky (odkazy na login).
       NEXT_PUBLIC_API_BASE: https://api.admtechnics.sk
       NEXT_PUBLIC_APP_URL: https://jobik.admtechnics.sk
-      # Vlastná doména (demo.admtechnics.sk) beží na koreni → žiadny basePath.
+      # Vlastná doména (registracia.admtechnics.sk) beží na koreni → žiadny basePath.
       # (Pri projektovej Pages URL by tu bolo NEXT_PUBLIC_BASE_PATH: /Jobik-Web.)
     steps:
       - uses: actions/checkout@v4
