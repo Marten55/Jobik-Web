@@ -2,7 +2,7 @@
   "name": "jobik-landing",
   "version": "0.1.0",
   "private": true,
-  "description": "Verejná statická stránka Jobík (O aplikácii + rezervácia) pre GitHub Pages. Oddelené od platenej appky.",
+  "description": "Verejná statická stránka Jobík (O aplikácii + registrácia) pre GitHub Pages. Oddelené od platenej appky.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
