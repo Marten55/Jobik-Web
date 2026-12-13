@@ -40,7 +40,7 @@ export function ReservationForm() {
     e.preventDefault();
     if (!consent) {
       setStatus("err");
-      setMsg("Bez súhlasu s odosielaním z tvojej adresy (UWG §7) nevieme rezerváciu spracovať.");
+      setMsg("Bez súhlasu s odosielaním z tvojej adresy (UWG §7) nevieme registráciu spracovať.");
       return;
     }
     setStatus("sending");
@@ -48,7 +48,7 @@ export function ReservationForm() {
 
     const plan = PLANS[form.plan];
     const details = [
-      "— REZERVÁCIA / OBJEDNÁVKA —",
+      "— REGISTRÁCIA / OBJEDNÁVKA —",
       `Balík: ${plan?.name ?? form.plan} (${plan?.priceEur ?? "?"} € / mes. bez DPH)`,
       `Obdobie: ${form.period} mes.`,
       `IČO: ${form.ico || "—"}   DIČ: ${form.dic || "—"}`,
@@ -90,7 +90,7 @@ export function ReservationForm() {
     return (
       <div className="card text-center">
         <div className="mb-2 text-2xl">✅</div>
-        <h2 className="mb-1 text-lg font-semibold">Rezervácia odoslaná</h2>
+        <h2 className="mb-1 text-lg font-semibold">Registrácia odoslaná</h2>
         <p className="text-sm text-muted">{msg}</p>
       </div>
     );
@@ -235,7 +235,7 @@ export function ReservationForm() {
       </label>
 
       <button type="submit" disabled={status === "sending"} className="btn mt-4 w-full">
-        {status === "sending" ? "Odosielam…" : "Rezervovať miesto"}
+        {status === "sending" ? "Odosielam…" : "Odoslať registráciu"}
       </button>
       <p className="mt-2 text-center text-xs text-muted">
         Nezáväzné odoslanie. Ozveme sa ti a pošleme faktúru — platíš až potom. Odoslaním súhlasíš{" "}

@@ -1,13 +1,13 @@
 # Jobík — verejná statická stránka
 
-Statický Next.js web (`output: export`) verejnej časti Jobíka — **O aplikácii + rezervácia** —
+Statický Next.js web (`output: export`) verejnej časti Jobíka — **O aplikácii + registrácia** —
 nasadzovaný na **GitHub Pages**. Toto je samostatný **verejný** repo len s webom;
 backend a platená appka žijú v samostatnom **súkromnom** repe (`Marten55/Jobik`).
 
 ## Stránky
-- `/` — „O aplikácii": ako to funguje, balíky (Start/Profi/Premium), rezervačný formulár
+- `/` — „O aplikácii": ako to funguje, balíky (Start/Profi/Premium), registračný formulár
 
-Rezervačný formulár POSTuje na verejný endpoint backendu (názov cesty je historický, bezplatné demo sa už neponúka):
+Registračný formulár POSTuje na verejný endpoint backendu (názov cesty je historický, bezplatné demo sa už neponúka):
 `POST {NEXT_PUBLIC_API_BASE}/api/demo-request`.
 
 ## Env premenné (build-time, nastavené vo workflowe)
