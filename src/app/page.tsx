@@ -7,7 +7,7 @@ import { APP_URL } from "@/lib/site";
 export const metadata = {
   title: "Jobík — nemecké zákazky pre tvoju remeselnú firmu",
   description:
-    "Nájdeme ti nemecké firmy = tvojich klientov a oslovíme ich za teba personalizovaným e-mailom z tvojej vlastnej adresy. Vyber balík a rezervuj si miesto.",
+    "Nájdeme ti nemecké firmy = tvojich klientov a oslovíme ich za teba personalizovaným e-mailom z tvojej vlastnej adresy. Vyber balík a zaregistruj sa.",
 };
 
 const STEPS = [
@@ -60,10 +60,10 @@ export default function HomePage() {
         <p className="mt-3 max-w-xl text-[15px] text-muted">
           Jobík za teba nájde nemecké firmy, ktoré si tvoje remeslo objednávajú ako subdodávku, a
           osloví ich personalizovaným e-mailom z tvojej vlastnej adresy. Ty riešiš len tie, čo
-          odpovedia. Vyber si balík nižšie a rezervuj si miesto — ozveme sa a spustíme onboarding.
+          odpovedia. Vyber si balík nižšie a zaregistruj sa — ozveme sa a spustíme onboarding.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
-          <a href="#rezervacia" className="btn">Rezervovať miesto</a>
+          <a href="#registracia" className="btn">Registrácia</a>
         </div>
       </section>
 
@@ -133,9 +133,9 @@ export default function HomePage() {
         </ul>
       </section>
 
-      {/* Rezervačný formulár */}
-      <section id="rezervacia" className="mb-6 scroll-mt-6">
-        <h2 className="mb-1 text-xl font-semibold">Rezervačný list</h2>
+      {/* Registračný formulár */}
+      <section id="registracia" className="mb-6 scroll-mt-6">
+        <h2 className="mb-1 text-xl font-semibold">Registračný formulár</h2>
         <p className="mb-5 text-sm text-muted">
           Vyplň, čo vieš — čím viac, tým rýchlejšie ťa naštartujeme. Nič sa neplatí hneď: ozveme sa
           ti, pošleme faktúru a po úhrade spustíme onboarding.
